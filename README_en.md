@@ -4,6 +4,13 @@
 
 [한국어](README_ko.md) · [English](README_en.md) · [日本語](README_jp.md) · [中文](README_zh.md)
 
+## 1.56.0 — 2026-10-18
+
+- Fixed the training dummy's damage meter and the floating damage numbers turning negative when a single hit dealt more than about 2.1 billion. A single hit now stops at `2147483647`, and the meter's total damage and DPS keep climbing past 2.1 billion.
+- Also fixed damage numbers turning negative on enemies whose HP goes past 2.1 billion with a large enemy HP multiplier.
+- **Training dummy damage scale** has been added to the `Enemies` tab, right under *Keep training dummies from breaking*. Pick x0.1 – x0.000001 and the damage dealt to dummies is shown scaled down by that much on the meter and in the damage numbers. It can be changed during a run.
+- The single-hit fix and the display scale follow the host's setting for the whole room, and guests without the mod see the same numbers. The total-damage fix applies on the screen of anyone using the mod.
+
 ## 1.55.0 — 2026-09-27
 
 - A new **Reset zoom to 100% key** row has been added to the `Display` tab, right under *Zoom out key*. Pressing the bound key puts the screen zoom straight back to 100% (the game's default).
@@ -196,6 +203,7 @@ Features that are not option rows, the journal name search and the QoL Info pane
 * All four multipliers: enemy spawn / health / damage / pattern speed (scope included)
 * Ease Blood Festival
 * Keep training dummies from breaking
+* Training dummy damage scale
 * Apply the spawn multiplier to mid-bosses
 
 **\<Run\>**
@@ -276,6 +284,7 @@ Values are kept per scope, so switching between scopes does not erase them.
 * **Applying Multipliers to Mid-Bosses:** Mid-bosses spawn in the numbers set by the spawn multiplier. Their health is already high, so applying the multiplier in full makes them take far too long; use the per-type scope to lower mid-bosses on their own, or pick `Divide by the spawn multiplier`.
 * **Ease Blood Festival:** Even when the enemy health multiplier is enabled, this forces life steal to be calculated using only each monster's 'base maximum health'.
 * **Keep training dummies from breaking:** The dummies in the training ground and at floor entrances / boss doors no longer shatter from a single hit, and a hit above 100,000 shows its real number on the damage meter. (The host’s setting applies to the whole room, and this row can be toggled during a run.)
+* **Training dummy damage scale:** Shows the damage dealt to dummies scaled down by x0.1 – x0.000001 on the damage meter and in the damage numbers, for measuring builds whose single hits go past what the meter can hold (2.1 billion). The HP actually taken off is unchanged, so turning on *Keep training dummies from breaking* as well is recommended. (The host’s setting applies to the whole room, and this row can be changed during a run.)
 
 From `x25` up the value is shown in red and a lag warning appears when you apply it. Commands accept up to 999x.
 

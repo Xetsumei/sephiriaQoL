@@ -1,5 +1,27 @@
 ﻿# Sephiria QoL — Patch notes
 
+## 1.57.1 — 2026-11-29
+
+- Updated for Sephiria 1.1.4.
+- Fixed buttons of other mods that register options through the game's mod options feature showing up in every tab of the QoL settings window.
+- With one-hand controls on keyboard and mouse, *Hold to keep dashing* and *Auto dash-attack chain* now dash toward the mouse cursor, as the game does. The character also no longer keeps walking to the click-to-move destination after such a dash.
+
+## 1.57.0 — 2026-11-02
+
+- Removed the run log. *Keep a run log* in the `Display` tab, *QoL Run Log* in the ESC menu and the `/qol runs` command are gone.
+- Run records saved so far (`SephiriaQoL.runs.json`) are left in place and not deleted.
+
+## 1.56.1 — 2026-11-01
+
+- Updated for Sephiria 1.1.1.
+- Fixed *Gain EXP and leaves instantly (skip drops)* and *Spread drop creation and processing across frames* doing nothing on game 1.1.1.
+- Fixed the slots shown by *Preview the slots the Mystic combo will double* sometimes not matching the slots that actually double on game 1.1.1.
+- With *Enable journal bans* on, artifact reward choices now follow game 1.1.1's rules: advanced artifacts whose combo requirement isn't met yet and unique artifacts already at max level no longer appear.
+- Fixed miracle choices sometimes coming up short when many miracles are banned with *Enable journal bans*.
+- Fixed *Stack picks at the wish fountain* letting you put in artifacts that game 1.1.1 does not allow in the wish fountain.
+- Fixed *Auto dash-attack chain* and *Auto special-then-basic attack* sending a dash or special attack when the attack button is used to interact in one-hand controls.
+- Rewards from the fountain where you pick EXP, leaves or dice are not affected by *EXP gain multiplier*, *Leaf gain multiplier* or *Gain EXP and leaves instantly (skip drops)*.
+
 ## 1.56.0 — 2026-10-18
 
 - Fixed the training dummy's damage meter and the floating damage numbers turning negative when a single hit dealt more than about 2.1 billion. A single hit now stops at `2147483647`, and the meter's total damage and DPS keep climbing past 2.1 billion.

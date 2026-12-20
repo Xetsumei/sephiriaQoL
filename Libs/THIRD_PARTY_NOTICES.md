@@ -1,7 +1,7 @@
 # 동봉한 제3자 구성요소
 
 SephiriaQoL 은 게임 메서드에 훅을 붙이기 위해 Harmony 를 씁니다.
-게임도, 이 모드도 Harmony 를 참조로 들고 있지 않으므로 `Libs/0Harmony.dll` 로 동봉합니다.
+게임 1.1.0 부터는 게임에 들어 있는 것을 쓰며, `Libs/0Harmony.dll` 은 예전 판의 자동 업데이트를 위해 함께 배포합니다.
 
 ## Harmony
 

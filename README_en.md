@@ -4,6 +4,13 @@
 
 [한국어](README_ko.md) · [English](README_en.md) · [日本語](README_jp.md) · [中文](README_zh.md)
 
+## 1.57.2 — 2026-12-20
+
+- Fixed talents bought with *Extra talent points* being removed after restarting the game.
+- Fixed the wish fountain window not opening and the Fruit Skewer window showing a raw `{VAL}` for guests when the host has items the guest does not.
+- Guests now see a notice when their items differ from the host's.
+- When a player without QoL is removed, the host is now told which setting lets them play together.
+
 ## 1.57.1 — 2026-11-29
 
 - Updated for Sephiria 1.1.4.
@@ -152,7 +159,6 @@ When all features are disabled, the game is designed to behave exactly like the 
 1. Extract the contents of the downloaded archive into the AddOns folder inside your Sephiria installation directory.
 2. The path should look like this:
    `.../Sephiria/AddOns/SephiriaQoL/SephiriaQol.dll`
-3. **Important:** The `Libs` folder must also be present in the same directory for the mod to work properly!
 
 No separate loader has to be installed. The game's built-in add-on loader reads it as is.
 

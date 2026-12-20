@@ -1,5 +1,14 @@
 ﻿# Sephiria QoL — Patch notes
 
+## 1.57.2 — 2026-12-20
+
+- Fixed talents bought with *Extra talent points* being removed after restarting the game.
+- Fixed the wish fountain window not opening and the Fruit Skewer window showing a raw `{VAL}` for guests when the host has items the guest does not.
+- Guests now see a notice when their items differ from the host's.
+- When a player without QoL is removed, the host is now told which setting lets them play together.
+- The Workshop version no longer puts `[QoL]` in front of the room name. The game marks modded rooms in the room list.
+- Uses the Harmony that ships with the game instead of the copy bundled with the mod. Requires Sephiria 1.1.0 or later.
+
 ## 1.57.1 — 2026-11-29
 
 - Updated for Sephiria 1.1.4.

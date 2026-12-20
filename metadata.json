@@ -1,6 +1,6 @@
 ﻿{
   "modName": "Sephiria QoL",
-  "modVersion": "1.57.1",
+  "modVersion": "1.57.2",
   "modAuthor": "Xetsumei",
   "dllFile": "SephiriaQoL.dll",
   "entryClass": "SephiriaQoL.QoLMod"

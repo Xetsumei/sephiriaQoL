@@ -4,6 +4,11 @@
 
 [한국어](README_ko.md) · [English](README_en.md) · [日本語](README_jp.md) · [中文](README_zh.md)
 
+## 1.58.0 — 2026-12-26
+
+- A new **Dash attack key** row has been added to the `General` tab, under *Auto dash-attack chain*. While you hold the bound key, you dash and dash attack in turn.
+- If no dash is left, it waits until one is ready. It does nothing with weapons that have no dash attack.
+
 ## 1.57.2 — 2026-12-20
 
 - Fixed talents bought with *Extra talent points* being removed after restarting the game.
@@ -207,6 +212,7 @@ You can also switch with `/qol on | host | solo | off`. This value alone is not 
 * Hold to keep dashing
 * Prefer dash attacks while holding dash
 * Auto dash-attack chain
+* Dash attack key
 * Auto special-then-basic attack
 * Expand preset slots to 100
 * Put the talent mirror in town
@@ -277,6 +283,7 @@ Only the settings you are currently using are exported. The nine slots are not i
 * **Hold to Keep Dashing:** Hold the dash key in combat and you keep dashing. No more mashing the key on `Infinite Dash` or dash-attack builds. It does nothing when you are out of dashes. The game never lets you run during combat anyway, so outside combat holding the key gives you the normal run; if combat ends while you are still holding it, you break into a run without pressing it again.
 * **Prefer Dash Attacks While Holding Dash:** A sub-option that only appears once `Hold to Keep Dashing` is on. In the base game, spamming dash while holding left click makes a **basic attack** come out mid-dash instead of a dash attack. With this on, one extra left click is sent at the start of every dash so the dash attack gets the first shot. Every resource and cooldown the game checks still applies, so a basic attack still comes out when the weapon will not give you a dash attack. (Bow, staff and golem weapons are excluded.)
 * **Auto Dash-Attack Chain:** Hold left click and [dash → dash attack] repeats. While a dash is available **no basic attack is let out** — basic attacks only carry on while you are out of dashes, and the moment one comes back the chain returns to dash attacks. It does nothing on weapons that have no dash attack (bow, staff, golem, and forms that drop the dash attack). (If you would rather hold the dash key instead, that is `Prefer dash attacks while holding dash`.)
+* **Dash Attack Key:** While you hold the bound key, [dash → dash attack] repeats. Left click stays your normal attack. If no dash is left, it waits until one is ready, and it does nothing with weapons that have no dash attack (bow, staff and so on). *Auto dash-attack chain* does not need to be on. Unbound by default.
 * **Auto Special-Then-Basic Attack:** Every left click fires the special attack first, and the basic attack follows right after. Weapons whose special sets up the next basic attack — the katana's sheathe-and-draw, for one — now run off a single button. Hold the button and [special → basic] repeats for as long as the special attack is available. The basic attack goes out 0.1 seconds after the special and the button is held until that attack starts, so the two strictly alternate. When you are short on MP the game shows its usual `Low MP!` and only the basic attack comes out. (Quarterstaff, dagger, katana and crossbow are covered. Weapons that fire on button release, like the greatsword and sword-and-shield, are excluded.)
 * **Separate the level-up and potion keys:** The game puts "open the level-up window" and "drink a potion" on one key (`R`). The condition is "not in battle and a reward is still pending", so **once a fight ends while you have postponed a level-up reward, you cannot drink a potion at all.** Turning this on reveals two key rows below it.
   * If you bind a potion key, the game's original key does nothing. If you leave it unbound, the original key keeps drinking as before.

@@ -1,7 +1,7 @@
 {
-    "version":  "1.57.2",
-    "zip":  "https://github.com/Xetsumei/sephiriaQoL/releases/download/1.57.2/SephiriaQoL.zip",
-    "sha256":  "461d7b389fffc56993b3b6fec74a1e2d27a9c1c87310c2d34e4ed7d8cc049736",
+    "version":  "1.58.0",
+    "zip":  "https://github.com/Xetsumei/sephiriaQoL/releases/download/1.58.0/SephiriaQoL.zip",
+    "sha256":  "0757378e1d0e99e030a2246ab6b199284a60b2bdd042501cc982044ebc03e511",
     "dllEntry":  "SephiriaQoL.dll",
     "libsVersion":  1,
     "notes":  ""

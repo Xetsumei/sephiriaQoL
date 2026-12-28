@@ -1,5 +1,10 @@
 ﻿# Sephiria QoL — Patch notes
 
+## 1.58.0 — 2026-12-26
+
+- A new **Dash attack key** row has been added to the `General` tab, under *Auto dash-attack chain*. While you hold the bound key, you dash and dash attack in turn.
+- If no dash is left, it waits until one is ready. It does nothing with weapons that have no dash attack.
+
 ## 1.57.2 — 2026-12-20
 
 - Fixed talents bought with *Extra talent points* being removed after restarting the game.
